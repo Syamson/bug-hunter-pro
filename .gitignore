@@ -1,0 +1,6 @@
+reports/
+*.pyc
+pycache
+.env
+*.log
+.state.json
